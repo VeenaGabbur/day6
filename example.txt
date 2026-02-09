@@ -1,0 +1,6 @@
+welcome to AIML Internship 2026
+python file handling 
+This is a new line added to the file.
+This is a new line added to the file.
+This is a new line added to the file.
+This is a new line added to the file.
